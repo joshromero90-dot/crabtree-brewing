@@ -85,10 +85,10 @@ export function TodayPromotion() {
           Shop small. Drink local. Support Crabtree!
         </p>
         <Image
-          src="/gallery/small-business-saturday-2026.webp"
-          alt="Crabtree's Small Business Saturday announcement, with two people showing a holiday sweatshirt and a four-pack in the taproom. Offers are listed above."
+          src="/gallery/small-business-saturday-2026-photo.webp"
+          alt="Two people showing a holiday sweatshirt and a four-pack in the Crabtree taproom."
           width={359}
-          height={782}
+          height={270}
           sizes="(min-width: 640px) 359px, calc(100vw - 80px)"
           className="mx-auto mt-6 h-auto w-full max-w-[359px] border border-ink-3"
         />
