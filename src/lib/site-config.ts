@@ -60,6 +60,14 @@ export type Beer = {
 // staff should punch these up with real copy.
 export const beers: Beer[] = [
   {
+    slug: "harborside-ale",
+    name: "Harborside Ale",
+    style: "Blonde Ale",
+    category: "Blondes, Pilsners & Wheats",
+    abv: "5%",
+    description: "Crisp, crushable blonde ale brewed exclusively for our friends at On The Hook",
+  },
+  {
     slug: "dearfield",
     name: "Dearfield Ale",
     style: "Strawberry Blonde Ale",
