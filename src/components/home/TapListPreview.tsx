@@ -25,7 +25,7 @@ export function TapListPreview() {
           </Link>
         </div>
 
-        <div className="mt-12 grid gap-px overflow-hidden border border-ink-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-px overflow-hidden border border-ink-3 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((beer) => (
             <BeerCard key={beer.slug} beer={beer} />
           ))}

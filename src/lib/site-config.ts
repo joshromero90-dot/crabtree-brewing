@@ -87,33 +87,12 @@ export const beers: Beer[] = [
     featured: true,
   },
   {
-    slug: "chronic-haze",
-    name: "Chronic Haze",
-    soldOut: true,
-    style: "Hazy IPA",
-    category: "Pale Ales",
-    // UNVERIFIED — sourced from a third-party bottle shop listing, not the
-    // brewery's own beer-menu page (which doesn't currently list this one).
-    abv: "7.5%",
-    description:
-      "It's hazy, it's juicy, it's a customer favorite. Order this between 4:20 PM and 4:22 PM for special pricing of $4.20!",
-    featured: true,
-  },
-  {
     slug: "cherry-lemon-sour",
     name: "Cherry Lemon Sour",
     style: "Fruit Sour Beer",
     category: "Sour Ales",
     abv: "5.32%",
     description: "A fruited sour brewed with cherry and lemon.",
-  },
-  {
-    slug: "sundrop",
-    name: "Sundrop",
-    style: "Blood Orange American Pale Ale",
-    category: "Pale Ales",
-    abv: "6.2%",
-    description: "American pale ale brewed with blood orange.",
   },
   {
     slug: "beerly-pilsner",

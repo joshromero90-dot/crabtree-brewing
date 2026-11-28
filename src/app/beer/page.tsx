@@ -6,7 +6,7 @@ import { beers, beerCategoryOrder, mocktailMenu } from "@/lib/site-config";
 import { slugify } from "@/lib/slugify";
 
 const DESCRIPTION =
-  "20+ beers on tap at Crabtree Brewing in Greeley, CO — blondes, IPAs, sours, stouts, hard seltzers, and our seasonal pumpkin beer. See what's pouring now.";
+  "Explore the beer menu at Crabtree Brewing in Greeley, CO — blondes, sours, stouts, hard seltzers, seasonal beers, and non-alcoholic options. See what's pouring now.";
 
 export const metadata: Metadata = {
   title: "Beer Menu: Pumpkin Beer & More",
@@ -31,7 +31,7 @@ export default function BeerPage() {
       category,
       items: beers.filter((b) => b.category === category),
     }))
-    .filter((c) => c.items.length > 0);
+    .filter((c) => c.items.length > 0 || c.category === "Pale Ales");
 
   return (
     <>
@@ -51,6 +51,13 @@ export default function BeerPage() {
                 {category}
               </h2>
               <div className="mt-6 grid gap-px overflow-hidden border border-ink-3 sm:grid-cols-2">
+                {category === "Pale Ales" && items.length === 0 && (
+                  <div className="flex min-h-36 items-center justify-center bg-ink-2 p-7 sm:col-span-2">
+                    <span className="beer-status-badge bg-blue font-sans text-[9px] font-bold tracking-[0.1em] text-ink uppercase">
+                      Coming Soon
+                    </span>
+                  </div>
+                )}
                 {items.map((beer) => (
                   <div
                     key={beer.slug}
