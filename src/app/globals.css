@@ -74,6 +74,10 @@ body,
   color: var(--color-cream);
 }
 
+body:has(.today-promotion[open]) {
+  overflow: hidden !important;
+}
+
 .text-balance {
   text-wrap: balance;
 }

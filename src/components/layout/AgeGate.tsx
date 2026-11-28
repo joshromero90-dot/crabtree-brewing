@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { TodayPromotion } from "./TodayPromotion";
 
 const STORAGE_KEY = "crabtree-21plus-verified";
 
@@ -21,7 +22,7 @@ export function AgeGate() {
     };
   }, [verified]);
 
-  if (verified) return null;
+  if (verified) return <TodayPromotion />;
 
   function handleYes() {
     localStorage.setItem(STORAGE_KEY, "true");
