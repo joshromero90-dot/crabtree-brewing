@@ -184,15 +184,6 @@ export const beers: Beer[] = [
     description: "Full-bodied oatmeal stout.",
   },
   {
-    slug: "oatmeal-raisin-cookie-stout",
-    name: "Oatmeal Raisin Cookie Stout",
-    style: "Stout",
-    category: "Stouts & Porters",
-    abv: "5.5%",
-    description: "Oatmeal raisin cookie stout.",
-    nowPouring: true,
-  },
-  {
     slug: "headless-horseman",
     name: "Headless Horseman",
     style: "Pumpkin Ale / Stout Blend",
