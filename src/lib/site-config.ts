@@ -143,6 +143,14 @@ export const beers: Beer[] = [
     description: "Seasonal amber ale.",
   },
   {
+    slug: "razz-aaa",
+    name: "Razz-AAA",
+    style: "Raspberry & Vanilla Amber Ale",
+    category: "Ambers & Reds",
+    abv: "6.7%",
+    description: "Serenity amber ale with raspberries and vanilla added.",
+  },
+  {
     slug: "chunkin-pumpkin",
     name: "Chunkin' Pumpkin",
     style: "Seasonal Pumpkin Ale",
