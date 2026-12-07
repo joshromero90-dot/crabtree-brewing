@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { CategoryNav } from "@/components/beer/CategoryNav";
 import { BackToTop } from "@/components/ui/BackToTop";
-import { beers, beerCategoryOrder, mocktailMenu } from "@/lib/site-config";
+import { beers, beerCategoryOrder, mocktailMenu, type Beer } from "@/lib/site-config";
 import { slugify } from "@/lib/slugify";
 
 const DESCRIPTION =
@@ -29,7 +29,20 @@ export default function BeerPage() {
   const categories = beerCategoryOrder
     .map((category) => ({
       category,
-      items: beers.filter((b) => b.category === category),
+      items: [
+        ...beers.filter((b) => b.category === category),
+        ...(category === "Non-Alcoholic"
+          ? mocktailMenu.drinks.map((drink): Beer => ({
+              slug: slugify(drink.name),
+              name: drink.name,
+              style: `${mocktailMenu.title} · Mocktail`,
+              category,
+              abv: "0%",
+              description: drink.description,
+            }))
+          : []),
+      ]
+        .sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base", numeric: true })),
     }))
     .filter((c) => c.items.length > 0 || c.category === "Pale Ales");
 
@@ -88,24 +101,7 @@ export default function BeerPage() {
                     ) : null}
                   </div>
                 ))}
-                {category === "Non-Alcoholic" && (
-                  mocktailMenu.drinks.map((drink) => (
-                    <div key={drink.name} className="bg-ink-2 p-7">
-                      <div className="flex items-start justify-between gap-4">
-                        <h3 className="font-display text-2xl tracking-wide text-cream uppercase">
-                          {drink.name}
-                        </h3>
-                        <span className="shrink-0 font-sans text-xs font-bold text-gold-dim">
-                          0%
-                        </span>
-                      </div>
-                      <span className="mt-1 block font-sans text-[11px] font-bold tracking-[0.15em] text-blue uppercase">
-                        {mocktailMenu.title} · Mocktail
-                      </span>
-                      <p className="mt-4 font-sans text-sm text-cream/50">{drink.description}</p>
-                    </div>
-                  ))
-                )}
+
               </div>
             </div>
           ))}
