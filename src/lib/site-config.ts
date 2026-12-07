@@ -54,10 +54,8 @@ export type Beer = {
   nowPouring?: boolean;
 };
 
-// Pulled from the live tap list at crabtreebrewing.com/beer-menu, grouped
-// the same way the source page groups them. Descriptions are kept to plain
-// facts (ingredients/style) rather than invented tasting notes — brewery
-// staff should punch these up with real copy.
+// Beer descriptions use the listed styles, ingredients, and brewery-provided facts.
+// Confirm additional tasting notes with the brewing team before adding them.
 export const beers: Beer[] = [
   {
     slug: "harborside-ale",
@@ -65,7 +63,7 @@ export const beers: Beer[] = [
     style: "Blonde Ale",
     category: "Blondes, Pilsners & Wheats",
     abv: "5%",
-    description: "Crisp, crushable blonde ale brewed exclusively for our friends at On The Hook",
+    description: "Crisp, crushable, and ready for good company. Brewed exclusively for our friends at On The Hook, this blonde ale keeps things easy from the first sip.",
   },
   {
     slug: "dearfield",
@@ -73,7 +71,7 @@ export const beers: Beer[] = [
     style: "Strawberry Blonde Ale",
     category: "Blondes, Pilsners & Wheats",
     abv: "5.0%",
-    description: "A blonde ale brewed with real strawberry. One of the taproom's best sellers.",
+    description: "Real strawberries bring a bright, fruity twist to this easygoing blonde. A taproom favorite for when you're after something refreshing with a little berry character.",
     featured: true,
   },
   {
@@ -82,7 +80,7 @@ export const beers: Beer[] = [
     style: "Fruit Sour Beer",
     category: "Sour Ales",
     abv: "5.8%",
-    description: "A tart, fruited sour built on strawberry and rhubarb. Taproom favorite.",
+    description: "Strawberry meets rhubarb in a lively, tart pour that keeps you coming back for another sip. A fruity taproom favorite with plenty of personality.",
     featured: true,
   },
   {
@@ -91,7 +89,7 @@ export const beers: Beer[] = [
     style: "Mexican Lager",
     category: "Blondes, Pilsners & Wheats",
     abv: "5.4%",
-    description: "Crisp, clean Mexican-style lager.",
+    description: "Crisp, clean, and made for kicking back. This Mexican-style lager is an easy pick for patio afternoons, catching up with friends, or settling into your favorite seat.",
     featured: true,
   },
   {
@@ -100,7 +98,7 @@ export const beers: Beer[] = [
     style: "Fruit Sour Beer",
     category: "Sour Ales",
     abv: "5.32%",
-    description: "A fruited sour brewed with cherry and lemon.",
+    description: "Cherry and lemon bring a bright, tangy twist to your glass. A fruit-filled sour for anyone who likes a little zing in their pint.",
   },
   {
     slug: "beerly-pilsner",
@@ -108,7 +106,7 @@ export const beers: Beer[] = [
     style: "Czech Style Pilsner",
     category: "Blondes, Pilsners & Wheats",
     abv: "4.6%",
-    description: "A traditional Czech-style pilsner.",
+    description: "A classic Czech-style pilsner for the simple pleasure of a well-made pint. An inviting choice when you're in the mood for a traditional lager.",
   },
   {
     slug: "livin-is-ez",
@@ -116,7 +114,7 @@ export const beers: Beer[] = [
     style: "American Wheat",
     category: "Blondes, Pilsners & Wheats",
     abv: "6.4%",
-    description: "Easy-drinking American wheat ale.",
+    description: "Take it easy with this laid-back American wheat ale. An easy-drinking pint that's right at home with good conversation and an afternoon at the taproom.",
   },
   {
     slug: "sunshine-rainbows",
@@ -124,7 +122,7 @@ export const beers: Beer[] = [
     style: "Blueberry & Raspberry Blonde Ale",
     category: "Blondes, Pilsners & Wheats",
     abv: "4.8%",
-    description: "Blonde ale brewed with blueberry and raspberry.",
+    description: "Blueberry and raspberry give this blonde ale a cheerful berry twist. A little fruit, a little sunshine, and a good excuse to stay awhile.",
   },
   {
     slug: "cherry-blossom",
@@ -132,7 +130,7 @@ export const beers: Beer[] = [
     style: "Cherry & Vanilla Blonde Ale",
     category: "Blondes, Pilsners & Wheats",
     abv: "6.4%",
-    description: "Blonde ale brewed with cherry and vanilla.",
+    description: "Cherry and vanilla come together in a blonde ale with a playful, dessert-inspired twist. A tempting pick when you're craving a little something different.",
   },
   {
     slug: "serenity",
@@ -140,7 +138,7 @@ export const beers: Beer[] = [
     style: "Seasonal Amber Ale",
     category: "Ambers & Reds",
     abv: "6.7%",
-    description: "Seasonal amber ale.",
+    description: "Settle in with a seasonal amber built for unhurried sipping. A welcoming change of pace when you're ready to explore the amber side of the tap list.",
   },
   {
     slug: "razz-aaa",
@@ -148,7 +146,7 @@ export const beers: Beer[] = [
     style: "Raspberry & Vanilla Amber Ale",
     category: "Ambers & Reds",
     abv: "6.7%",
-    description: "Serenity amber ale with raspberries and vanilla added.",
+    description: "Serenity gets a berry-filled makeover with raspberries and vanilla. The familiar amber base takes a playful turn for a pint with a little extra personality.",
   },
   {
     slug: "chunkin-pumpkin",
@@ -157,7 +155,7 @@ export const beers: Beer[] = [
     category: "Ambers & Reds",
     abv: "6.7%",
     description:
-      "Annual fall release — real pumpkin added directly into the mash tun with a mix of spices.",
+      "Fall in a glass, brewed with real pumpkin in the mash and a mix of spices. Our annual autumn release brings a little sweater-weather spirit to the taproom.",
   },
   {
     slug: "rocky-mountain-red",
@@ -165,7 +163,7 @@ export const beers: Beer[] = [
     style: "Irish Red",
     category: "Ambers & Reds",
     abv: "5.0%",
-    description: "Irish-style red ale.",
+    description: "An Irish-style red with an easygoing spirit. Pull up a chair and make it your companion for a relaxed round with friends.",
   },
   {
     slug: "cali-steam",
@@ -173,7 +171,7 @@ export const beers: Beer[] = [
     style: "Steam Beer",
     category: "Ambers & Reds",
     abv: "5.0%",
-    description: "California common / steam beer.",
+    description: "Discover a California classic with this steam-style beer. A change of pace from your usual pint and a chance to strike a little gold on the tap list.",
   },
   {
     slug: "oatmeal-stout",
@@ -181,7 +179,7 @@ export const beers: Beer[] = [
     style: "Oatmeal Stout",
     category: "Stouts & Porters",
     abv: "7.0%",
-    description: "Full-bodied oatmeal stout.",
+    description: "Full-bodied and ready for slow sipping. This oatmeal stout is a satisfying pick when you're in the mood for a richer, more substantial pint.",
   },
   {
     slug: "headless-horseman",
@@ -189,7 +187,7 @@ export const beers: Beer[] = [
     style: "Pumpkin Ale / Stout Blend",
     category: "Stouts & Porters",
     abv: "6.8%",
-    description: "A 50/50 blend of Chunkin' Pumpkin and Oatmeal Stout. Seasonal.",
+    description: "Two taproom favorites, one seasonal pour. Equal parts Chunkin' Pumpkin and Oatmeal Stout bring pumpkin, spice, and full-bodied stout character together in your glass.",
   },
   {
     slug: "velvet-nitro",
@@ -197,7 +195,7 @@ export const beers: Beer[] = [
     style: "Nitro Stout",
     category: "Stouts & Porters",
     abv: "4.5%",
-    description: "Nitro-poured stout, silky and smooth. Please allow a bit of extra time for this pour.",
+    description: "Silky, smooth, and worth the wait. A nitro pour gives this stout its velvety feel—allow a little extra time, then settle in and enjoy.",
   },
   {
     slug: "blank-slate",
@@ -205,7 +203,7 @@ export const beers: Beer[] = [
     style: "Hard Seltzer",
     category: "Hard Seltzers",
     abv: "5.0%",
-    description: "Choose your own adventure — pick from over 12 syrup flavors.",
+    description: "Your glass, your flavor adventure. Choose from over 12 syrup flavors and make this hard seltzer your own—keep it familiar or try a new combination.",
   },
   {
     slug: "hop-water",
@@ -214,7 +212,7 @@ export const beers: Beer[] = [
     category: "Non-Alcoholic",
     abv: "0%",
     description:
-      "Sparkling water with mosaic hops and butterfly pea flower. Optional: choose your own flavor.",
+      "Keep it bright and bubbly with Mosaic hops and butterfly pea flower, minus the alcohol. Enjoy it as it comes or choose a flavor to make it your own.",
   },
 ];
 
