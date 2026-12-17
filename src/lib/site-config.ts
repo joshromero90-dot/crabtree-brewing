@@ -255,7 +255,18 @@ export type BrewEvent = {
   | { recurring?: false; startsOn: `${number}-${number}-${number}` }
 );
 
+export const holidayReleaseParty = {
+  slug: "holiday-ale-release-party",
+  title: "Holiday Ale Release & Sweater Party",
+  date: "Wednesday, December 23",
+  startsOn: "2026-12-23",
+  time: "All day",
+  description:
+    "Join us at the taproom for the Holiday Ale release. Wear any sweater—cozy, classy, festive, or ugly—for buy-one-get-one pints. Limit one offer per customer.",
+} as const satisfies BrewEvent;
+
 export const events: BrewEvent[] = [
+  holidayReleaseParty,
   {
     slug: "trivia-night",
     title: "Trivia",

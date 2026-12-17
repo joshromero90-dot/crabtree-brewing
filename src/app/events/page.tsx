@@ -36,7 +36,7 @@ export default function EventsPage() {
       <section className="mx-auto max-w-4xl px-6 py-16">
         <ul className="flex flex-col divide-y divide-ink-3 border-t border-b border-ink-3">
           {events.map((event) => (
-            <li key={event.slug} className="flex flex-col gap-3 py-7 sm:flex-row sm:items-center sm:justify-between">
+            <li key={event.slug} id={event.slug} className="scroll-mt-72 flex flex-col gap-3 py-7 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <div className="flex items-center gap-3">
                   <h2 className="font-display text-2xl tracking-wide text-cream uppercase">

@@ -2,11 +2,14 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { HolidayPromotion } from "./HolidayPromotion";
 import { TodayPromotion } from "./TodayPromotion";
 
 const STORAGE_KEY = "crabtree-21plus-verified";
 
 export function AgeGate() {
+  const pathname = usePathname();
   const [verified, setVerified] = useState(false);
 
   useEffect(() => {
@@ -22,7 +25,7 @@ export function AgeGate() {
     };
   }, [verified]);
 
-  if (verified) return <TodayPromotion />;
+  if (verified) return <>{pathname === "/" && <HolidayPromotion />}<TodayPromotion /></>;
 
   function handleYes() {
     localStorage.setItem(STORAGE_KEY, "true");
