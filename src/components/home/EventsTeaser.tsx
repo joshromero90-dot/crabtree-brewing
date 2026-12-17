@@ -17,7 +17,7 @@ export async function EventsTeaser() {
             This Week
           </h2>
           <p className="mt-6 max-w-sm font-sans text-sm text-cream/50">
-            This week at the taproom, including our weekly trivia and poker nights.
+            This week at the taproom, including our weekly trivia night.
           </p>
         </div>
 

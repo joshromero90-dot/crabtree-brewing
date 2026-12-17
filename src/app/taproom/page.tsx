@@ -43,7 +43,7 @@ const FAQS = [
   {
     question: "Does Crabtree Brewing have events?",
     answer:
-      "Yes — trivia night is every Wednesday at 7 PM and poker night is every Thursday at 6 PM, plus seasonal one-off releases. See the full events calendar for what's coming up.",
+      "Yes — trivia night is every Wednesday at 7 PM, and we host seasonal releases. See the full events calendar for what's coming up.",
   },
   {
     question: "How many beers does Crabtree Brewing have on tap?",

@@ -276,13 +276,4 @@ export const events: BrewEvent[] = [
       "Trivia every Wednesday at 7:00 PM. It's free to play, and you can win prizes from the brewery!",
     recurring: true,
   },
-  {
-    slug: "poker-night",
-    title: "Poker",
-    date: "Every Thursday",
-    time: "6:00 PM",
-    description:
-      "Free to play with any beer or food purchase. Win prizes at the weekly and quarterly tournaments.",
-    recurring: true,
-  },
 ];

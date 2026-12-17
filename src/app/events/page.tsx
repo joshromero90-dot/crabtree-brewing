@@ -3,7 +3,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { events } from "@/lib/site-config";
 
 const DESCRIPTION =
-  "Weekly trivia and poker nights plus seasonal releases at Crabtree Brewing's taproom in Greeley, CO. Looking for events in Greeley this week? Start here.";
+  "Weekly trivia and seasonal releases at Crabtree Brewing's taproom in Greeley, CO. Looking for events in Greeley this week? Start here.";
 
 export const metadata: Metadata = {
   title: "Events in Greeley, CO",
