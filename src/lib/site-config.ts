@@ -102,11 +102,11 @@ export const beers: Beer[] = [
   },
   {
     slug: "beerly-pilsner",
-    name: "Beerly Pilsner",
+    name: "Beerley Pilsner",
     style: "Czech Style Pilsner",
     category: "Blondes, Pilsners & Wheats",
     abv: "4.6%",
-    description: "A classic Czech-style pilsner for the simple pleasure of a well-made pint. An inviting choice when you're in the mood for a traditional lager.",
+    description: "A classic Czech-style pilsner for the simple pleasure of a well-made pint. Perfect choice when you're in the mood for something traditional and refreshing.",
   },
   {
     slug: "livin-is-ez",
