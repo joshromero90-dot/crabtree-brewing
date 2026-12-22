@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Anton, Inter } from "next/font/google";
+import { Inter, Jost } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -7,9 +7,9 @@ import { AgeGate } from "@/components/layout/AgeGate";
 import { StructuredData } from "@/components/layout/StructuredData";
 import { site } from "@/lib/site-config";
 
-const anton = Anton({
-  variable: "--font-anton",
-  weight: "400",
+const jost = Jost({
+  variable: "--font-jost",
+  weight: "700",
   subsets: ["latin"],
 });
 
@@ -72,7 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${anton.variable} ${inter.variable} h-full scroll-smooth antialiased`}
+      className={`${jost.variable} ${inter.variable} h-full scroll-smooth antialiased`}
     >
       <body className="flex min-h-full flex-col bg-ink text-cream">
         <StructuredData />
