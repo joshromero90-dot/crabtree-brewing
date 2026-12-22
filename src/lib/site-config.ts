@@ -58,6 +58,14 @@ export type Beer = {
 // Confirm additional tasting notes with the brewing team before adding them.
 export const beers: Beer[] = [
   {
+    slug: "no-coast-no-problem",
+    name: "No Coast, No Problem IPA",
+    style: "West Coast IPA",
+    category: "Pale Ales",
+    abv: "8%",
+    description: "Back on tap for IPA fans. Who needs a coast?",
+  },
+  {
     slug: "harborside-ale",
     name: "Harborside Ale",
     style: "Blonde Ale",
