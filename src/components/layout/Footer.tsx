@@ -12,8 +12,8 @@ export function Footer() {
               Crabtree
             </span>
             <p className="mt-3 max-w-xs font-sans text-sm text-ink/85">
-              Greeley&rsquo;s original production brewery — proud to pour quality beer and
-              genuine community since {site.established}.
+              Greeley&rsquo;s original production brewery; proud to pour quality beer and
+              foster genuine community since {site.established}.
             </p>
           </div>
 
