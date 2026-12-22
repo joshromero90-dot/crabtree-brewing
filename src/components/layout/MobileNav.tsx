@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { NavLink } from "./NavLink";
 import { useState } from "react";
 import { site } from "@/lib/site-config";
 
@@ -36,23 +36,23 @@ export function MobileNav() {
         <div className="absolute inset-x-0 top-full z-40 border-b border-ink-3 bg-ink px-6 py-6 shadow-[0_20px_40px_rgba(0,0,0,0.5)]">
           <nav className="flex flex-col gap-5">
             {NAV.map((item) => (
-              <Link
+              <NavLink
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
                 {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="font-display text-2xl tracking-wide text-cream uppercase border border-transparent px-2 py-1.5 transition-colors hover:border-gold hover:bg-gold/15 hover:text-cream focus-visible:border-gold focus-visible:bg-gold/15 focus-visible:text-cream active:bg-gold/25"
+                className="font-display text-2xl tracking-wide text-cream uppercase border border-transparent px-2 py-1.5 transition-colors hover:border-gold hover:bg-gold/15 hover:text-cream focus-visible:border-gold focus-visible:bg-gold/15 focus-visible:text-cream active:bg-gold/25 aria-[current=page]:border-gold aria-[current=page]:bg-gold/15 aria-[current=page]:text-cream"
               >
                 {item.label}
-              </Link>
+              </NavLink>
             ))}
-            <Link
+            <NavLink
               href="/taproom"
               onClick={() => setOpen(false)}
               className="mt-2 w-fit border-2 border-gold bg-gold px-4 py-2 font-sans text-xs font-bold tracking-[0.15em] text-cream uppercase"
             >
               Visit Us
-            </Link>
+            </NavLink>
           </nav>
         </div>
       )}

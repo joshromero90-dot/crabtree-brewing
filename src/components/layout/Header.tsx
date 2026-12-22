@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { NavLink } from "./NavLink";
 import { Logo } from "./Logo";
 import { StatusTicker } from "./StatusTicker";
 import { MobileNav } from "./MobileNav";
@@ -21,22 +21,22 @@ export function Header() {
           <Logo />
           <nav className="hidden items-center gap-6 lg:flex xl:gap-8">
             {NAV.map((item) => (
-              <Link
+              <NavLink
                 key={item.href}
                 href={item.href}
                 {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="font-sans text-xs font-semibold tracking-[0.18em] text-cream/60 uppercase border border-transparent px-2 py-1.5 transition-colors hover:border-gold hover:bg-gold/15 hover:text-cream focus-visible:border-gold focus-visible:bg-gold/15 focus-visible:text-cream active:bg-gold/25"
+                className="font-sans text-xs font-semibold tracking-[0.18em] text-cream/60 uppercase border border-transparent px-2 py-1.5 transition-colors hover:border-gold hover:bg-gold/15 hover:text-cream focus-visible:border-gold focus-visible:bg-gold/15 focus-visible:text-cream active:bg-gold/25 aria-[current=page]:border-gold aria-[current=page]:bg-gold/15 aria-[current=page]:text-cream"
               >
                 {item.label}
-              </Link>
+              </NavLink>
             ))}
           </nav>
-          <Link
+          <NavLink
             href="/taproom"
-            className="hidden shrink-0 border-2 border-gold bg-gold px-4 py-2 font-sans text-xs font-bold tracking-[0.15em] text-cream uppercase transition-colors hover:bg-transparent hover:text-gold-dim lg:block"
+            className="hidden shrink-0 border-2 border-gold bg-gold px-4 py-2 font-sans text-xs font-bold tracking-[0.15em] text-cream uppercase transition-colors hover:bg-transparent hover:text-gold-dim aria-[current=page]:hover:bg-gold aria-[current=page]:hover:text-cream lg:block"
           >
             Visit Us
-          </Link>
+          </NavLink>
           <MobileNav />
         </div>
       </div>
