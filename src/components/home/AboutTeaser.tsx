@@ -6,7 +6,7 @@ import Image from "next/image";
 export function AboutTeaser() {
   return (
     <section className="relative overflow-hidden border-b border-ink-3 bg-ink">
-      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-[21fr_23fr] lg:gap-16">
         <div className="max-w-2xl">
           <Eyebrow>Since {site.established}</Eyebrow>
           <h2 className="mt-4 font-display text-4xl leading-none tracking-[-0.04em] text-blue-deep sm:text-6xl">
@@ -24,14 +24,14 @@ export function AboutTeaser() {
             </Button>
           </div>
         </div>
-        <figure className="w-full max-w-lg justify-self-center lg:justify-self-end">
+        <figure className="w-full max-w-[589px] justify-self-center lg:justify-self-end">
           <div className="overflow-hidden border-2 border-ink-3 shadow-lg">
             <Image
               src="/gallery/oktobrewfest-2026-booth.webp"
               alt="Three people raising beers at Crabtree Brewing's autumn-decorated booth at OktoBrewfest 2026"
               width={1400}
               height={1050}
-              sizes="(min-width: 1024px) 40vw, (min-width: 640px) 512px, calc(100vw - 48px)"
+              sizes="(min-width: 1228px) 558px, (min-width: 1024px) calc(52.27vw - 84px), (min-width: 640px) min(589px, calc(100vw - 96px)), calc(100vw - 64px)"
               className="h-auto w-full"
             />
           </div>
