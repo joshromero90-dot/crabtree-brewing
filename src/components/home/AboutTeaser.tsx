@@ -13,9 +13,10 @@ export function AboutTeaser() {
             Greeley&rsquo;s OG Brewery
           </h2>
           <p className="mt-6 font-sans text-base text-cream/60">
-            What started as a homebrewing habit in {site.established} became Greeley&rsquo;s original production brewery. Today, it&rsquo;s Greeley&rsquo;s
-            destination brewery — seasonal beers, special releases, and an endless supply of
-            great people. Come for the brew, stay for the vibes.
+            What started as a homebrewing habit in {site.established} became Greeley&rsquo;s
+            original production brewery. Today, it&rsquo;s a beloved Greeley institution that
+            provides great beer and a great spot to hang out and meet new friends. Come for
+            the brew, stay for the vibes.
           </p>
           <div className="mt-8">
             <Button href="/about" variant="outline">
