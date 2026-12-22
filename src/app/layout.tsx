@@ -74,14 +74,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${jost.variable} ${inter.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-ink text-cream">
+      <body className="flex min-h-full flex-col p-2 text-cream sm:px-6 sm:py-8">
         <StructuredData />
         <AgeGate />
-        <Header />
-        <main className="flex-1 bg-[#102f43] sm:px-6 sm:py-8">
-          <div className="mx-auto max-w-[1180px] bg-ink shadow-xl">{children}</div>
-        </main>
-        <Footer />
+        <div className="mx-auto flex w-full max-w-[1180px] flex-1 flex-col shadow-xl">
+          <Header />
+          <main className="flex-1 bg-ink">{children}</main>
+          <Footer />
+        </div>
       </body>
     </html>
   );

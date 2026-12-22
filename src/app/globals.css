@@ -56,14 +56,13 @@
 }
 
 body {
-  background: var(--color-ink);
+  background: #102f43;
   color: var(--color-cream);
   font-family: var(--font-sans);
 }
 
 /* Reuse one small grain tile across all routes and brand surfaces.
    The tile has a baked-in white wash; multiply retains each surface's color. */
-body,
 .bg-ink,
 .bg-ink\/95,
 .bg-ink-2,
