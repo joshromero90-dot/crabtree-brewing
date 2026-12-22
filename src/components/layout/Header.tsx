@@ -25,7 +25,7 @@ export function Header() {
                 key={item.href}
                 href={item.href}
                 {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="font-sans text-xs font-semibold tracking-[0.18em] text-cream/60 uppercase transition-colors hover:text-gold-dim"
+                className="font-sans text-xs font-semibold tracking-[0.18em] text-cream/60 uppercase border border-transparent px-2 py-1.5 transition-colors hover:border-gold hover:bg-gold/15 hover:text-cream focus-visible:border-gold focus-visible:bg-gold/15 focus-visible:text-cream active:bg-gold/25"
               >
                 {item.label}
               </Link>

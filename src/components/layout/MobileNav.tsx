@@ -41,7 +41,7 @@ export function MobileNav() {
                 href={item.href}
                 onClick={() => setOpen(false)}
                 {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="font-display text-2xl tracking-wide text-cream uppercase hover:text-gold-dim"
+                className="font-display text-2xl tracking-wide text-cream uppercase border border-transparent px-2 py-1.5 transition-colors hover:border-gold hover:bg-gold/15 hover:text-cream focus-visible:border-gold focus-visible:bg-gold/15 focus-visible:text-cream active:bg-gold/25"
               >
                 {item.label}
               </Link>
