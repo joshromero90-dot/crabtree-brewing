@@ -2,6 +2,7 @@ import { NavLink } from "./NavLink";
 import { Logo } from "./Logo";
 import { StatusTicker } from "./StatusTicker";
 import { MobileNav } from "./MobileNav";
+import { ResponsiveHeader } from "./ResponsiveHeader";
 import { site } from "@/lib/site-config";
 
 const NAV = [
@@ -14,7 +15,7 @@ const NAV = [
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50">
+    <ResponsiveHeader>
       <StatusTicker />
       <div className="border-b border-ink-3 bg-ink/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
@@ -40,6 +41,6 @@ export function Header() {
           <MobileNav />
         </div>
       </div>
-    </header>
+    </ResponsiveHeader>
   );
 }

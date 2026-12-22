@@ -95,6 +95,19 @@ header .site-logo > :is(img, span) {
   height: 162px;
 }
 
+@media (width < 48rem) {
+  header[data-compact] .site-logo > :is(img, span) {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+@media (width < 48rem) and (prefers-reduced-motion: no-preference) {
+  header .site-logo > :is(img, span) {
+    transition: width 180ms ease, height 180ms ease;
+  }
+}
+
 header .site-nav a,
 .beer-category-link,
 .site-button {
