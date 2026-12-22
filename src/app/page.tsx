@@ -30,10 +30,10 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <AboutTeaser />
+      <EventsTeaser />
       <QuickInfo />
       <TapListPreview />
-      <EventsTeaser />
-      <AboutTeaser />
       <MerchBanner />
     </>
   );

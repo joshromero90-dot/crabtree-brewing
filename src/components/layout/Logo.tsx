@@ -10,7 +10,7 @@ const hasRealLogo = fs.existsSync(path.join(process.cwd(), "public", "logo.png")
 
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <Link href="/" className={`flex items-center ${className}`}>
+    <Link href="/" className={`site-logo flex items-center ${className}`}>
       {hasRealLogo ? (
         <Image
           src="/logo.png"

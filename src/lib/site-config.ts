@@ -117,14 +117,6 @@ export const beers: Beer[] = [
     description: "A classic Czech-style pilsner for the simple pleasure of a well-made pint. Perfect choice when you're in the mood for something traditional and refreshing.",
   },
   {
-    slug: "livin-is-ez",
-    name: "Livin' is EZ",
-    style: "American Wheat",
-    category: "Blondes, Pilsners & Wheats",
-    abv: "6.4%",
-    description: "Take it easy with this laid-back American wheat ale. An easy-drinking pint that's right at home with good conversation and an afternoon at the taproom.",
-  },
-  {
     slug: "sunshine-rainbows",
     name: "Sunshine & Rainbows",
     style: "Blueberry & Raspberry Blonde Ale",

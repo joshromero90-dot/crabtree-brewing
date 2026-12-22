@@ -78,7 +78,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <StructuredData />
         <AgeGate />
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 bg-[#102f43] sm:px-6 sm:py-8">
+          <div className="mx-auto max-w-[1180px] bg-ink shadow-xl">{children}</div>
+        </main>
         <Footer />
       </body>
     </html>

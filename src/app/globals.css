@@ -89,6 +89,57 @@ body:has(.today-promotion[open]) {
   text-wrap: balance;
 }
 
+/* Three times the 54px logo in the homepage concept. */
+header .site-logo > :is(img, span) {
+  width: 162px;
+  height: 162px;
+}
+
+header .site-nav a,
+.beer-category-link,
+.site-button {
+  border: 1px solid #102f43;
+  box-shadow: 2px 2px 0 #102f43;
+  background-color: var(--color-ink);
+  color: #102f43;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.09em;
+}
+
+:is(header .site-nav a, .beer-category-link):is(:hover, :focus-visible, [aria-current]),
+.site-button:is(.site-button-solid, :hover, :focus-visible) {
+  background-color: var(--color-gold);
+}
+
+.site-button:active,
+header .site-nav a:active,
+.beer-category-link:active {
+  box-shadow: none;
+  translate: 2px 2px;
+}
+
+.site-button::after {
+  content: "↗" / "";
+  margin-inline-start: 0.25em;
+}
+
+#events .site-button {
+  border-color: var(--color-ink);
+  box-shadow: 2px 2px 0 var(--color-ink);
+  background-color: transparent;
+  color: var(--color-ink);
+}
+
+#events .site-button:is(:hover, :focus-visible) {
+  background-color: var(--color-ink);
+  color: var(--color-blue-deep);
+}
+
+#events .site-button:active {
+  box-shadow: none;
+}
+
 /* Keep status copy inside the solid center of the starburst. */
 .beer-status-badge {
   display: inline-flex;

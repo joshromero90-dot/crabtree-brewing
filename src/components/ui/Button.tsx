@@ -23,12 +23,12 @@ export function Button({
   onDark = false,
 }: Props) {
   const base =
-    "inline-flex items-center justify-center gap-2 border-2 px-6 py-3 font-sans text-xs font-bold tracking-[0.15em] uppercase transition-colors";
+    "site-button inline-flex items-center justify-center gap-2 border-2 px-6 py-3 font-sans text-xs font-bold tracking-[0.15em] uppercase transition-colors";
   const hoverText = onDark ? "hover:text-gold" : "hover:text-gold-dim";
   const outlineText = onDark ? "text-ink border-ink/30" : "text-cream border-cream/30";
   const styles =
     variant === "solid"
-      ? `border-gold bg-gold text-cream hover:bg-transparent ${hoverText}`
+      ? `site-button-solid border-gold bg-gold text-cream hover:bg-transparent ${hoverText}`
       : `${outlineText} hover:border-gold ${hoverText}`;
 
   const props = external ? { target: "_blank", rel: "noopener noreferrer" } : {};

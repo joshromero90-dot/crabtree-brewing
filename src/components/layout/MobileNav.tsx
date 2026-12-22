@@ -34,7 +34,7 @@ export function MobileNav() {
 
       {open && (
         <div className="absolute inset-x-0 top-full z-40 border-b border-ink-3 bg-ink px-6 py-6 shadow-[0_20px_40px_rgba(0,0,0,0.5)]">
-          <nav className="flex flex-col gap-5">
+          <nav className="site-nav flex flex-col gap-3">
             {NAV.map((item) => (
               <NavLink
                 key={item.href}
@@ -49,7 +49,7 @@ export function MobileNav() {
             <NavLink
               href="/taproom"
               onClick={() => setOpen(false)}
-              className="mt-2 w-fit border-2 border-gold bg-gold px-4 py-2 font-sans text-xs font-bold tracking-[0.15em] text-cream uppercase"
+              className="site-button site-button-solid mt-2 w-fit border-2 border-gold bg-gold px-4 py-2 font-sans text-xs font-bold tracking-[0.15em] text-cream uppercase"
             >
               Visit Us
             </NavLink>

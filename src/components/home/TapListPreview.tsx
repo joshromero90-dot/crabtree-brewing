@@ -33,7 +33,7 @@ export function TapListPreview() {
 
         <div className="mt-10">
           <Button href="/beer" variant="outline">
-            See All 20+ Beers
+            See Full Beer Menu
           </Button>
         </div>
       </div>

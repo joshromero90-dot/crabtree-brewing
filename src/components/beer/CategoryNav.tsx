@@ -46,11 +46,8 @@ export function CategoryNav({ categories }: { categories: string[] }) {
               <li key={slug}>
                 <a
                   href={`#${slug}`}
-                  className={`inline-block border px-4 py-2 font-sans text-xs font-bold tracking-[0.1em] uppercase transition-colors ${
-                    isActive
-                      ? "border-gold bg-gold text-cream"
-                      : "border-ink-3 text-cream/60 hover:border-gold hover:text-gold-dim"
-                  }`}
+                  aria-current={isActive ? "location" : undefined}
+                  className="beer-category-link inline-block px-4 py-2 text-xs uppercase transition-colors"
                 >
                   {category}
                 </a>
