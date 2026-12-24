@@ -58,6 +58,14 @@ export type Beer = {
 // Confirm additional tasting notes with the brewing team before adding them.
 export const beers: Beer[] = [
   {
+    slug: "holiday-ale",
+    name: "Holiday Ale",
+    style: "Cranberry & Blood Orange Holiday Ale",
+    category: "Seasonal Ales",
+    abv: "6.2%",
+    description: "Celebrate the season with cranberry and blood orange in a festive holiday ale. A little holiday cheer to share with friends at the taproom.",
+  },
+  {
     slug: "no-coast-no-problem",
     name: "No Coast, No Problem IPA",
     style: "West Coast IPA",
@@ -152,7 +160,7 @@ export const beers: Beer[] = [
     slug: "chunkin-pumpkin",
     name: "Chunkin' Pumpkin",
     style: "Seasonal Pumpkin Ale",
-    category: "Ambers & Reds",
+    category: "Seasonal Ales",
     abv: "6.7%",
     description:
       "Fall in a glass, brewed with real pumpkin in the mash and a mix of spices. Our annual autumn release brings a little sweater-weather spirit to the taproom.",
@@ -238,6 +246,7 @@ export const beerCategoryOrder = [
   "Pale Ales",
   "Sour Ales",
   "Ambers & Reds",
+  "Seasonal Ales",
   "Stouts & Porters",
   "Hard Seltzers",
   "Non-Alcoholic",
