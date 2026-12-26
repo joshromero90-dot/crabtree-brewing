@@ -275,7 +275,6 @@ export const holidayReleaseParty = {
 } as const satisfies BrewEvent;
 
 export const events: BrewEvent[] = [
-  holidayReleaseParty,
   {
     slug: "trivia-night",
     title: "Trivia",
