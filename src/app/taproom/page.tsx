@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
 };
 
-const FAQS = [
+const FAQS: { question: string; answer: string; link?: { href: string; text: string } }[] = [
   {
     question: "What are Crabtree Brewing's taproom hours?",
     answer:
@@ -39,6 +39,15 @@ const FAQS = [
     question: "Is Crabtree Brewing dog and family friendly?",
     answer:
       "You bet — the whole family is welcome throughout the taproom. Good dogs are welcome too, out on the patio: leash on, best behavior on, tail wags encouraged.",
+  },
+  {
+    question: "Is outside food allowed?",
+    answer:
+      "No. Outside food and water bottles are not allowed, as we now have an in-house kitchen operated by Rubbin' Butts BBQ. Follow them on Facebook by",
+    link: {
+      href: "https://www.facebook.com/share/19n4gWe3ou/?mibextid=wwXIfr",
+      text: "clicking here!",
+    },
   },
   {
     question: "Does Crabtree Brewing have events?",
@@ -58,7 +67,7 @@ const FAQ_JSON_LD = {
   mainEntity: FAQS.map((faq) => ({
     "@type": "Question",
     name: faq.question,
-    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    acceptedAnswer: { "@type": "Answer", text: [faq.answer, faq.link?.text].filter(Boolean).join(" ") },
   })),
 };
 
@@ -136,7 +145,22 @@ export default function TaproomPage() {
             {FAQS.map((faq) => (
               <div key={faq.question} className="py-6">
                 <h3 className="font-sans text-base font-bold text-cream">{faq.question}</h3>
-                <p className="mt-2 font-sans text-sm text-cream/60">{faq.answer}</p>
+                <p className="mt-2 font-sans text-sm text-cream/60">
+                  {faq.answer}
+                  {faq.link && (
+                    <>
+                      {" "}
+                      <a
+                        href={faq.link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-deep underline underline-offset-4 hover:text-gold-dim focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-deep"
+                      >
+                        {faq.link.text}
+                      </a>
+                    </>
+                  )}
+                </p>
               </div>
             ))}
           </div>
