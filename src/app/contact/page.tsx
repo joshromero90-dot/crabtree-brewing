@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TaproomFAQ } from "@/components/ui/TaproomFAQ";
 import { PageHero } from "@/components/ui/PageHero";
 import { site } from "@/lib/site-config";
 
@@ -76,6 +77,7 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+      <TaproomFAQ />
     </>
   );
 }
