@@ -58,6 +58,14 @@ export type Beer = {
 // Confirm additional tasting notes with the brewing team before adding them.
 export const beers: Beer[] = [
   {
+    slug: "out-of-the-blue",
+    name: "Out of the Blue",
+    style: "Blueberry Wheat",
+    category: "Blondes, Pilsners & Wheats",
+    abv: "5%",
+    description: "Blueberry brings a fruity twist to this wheat beer. Pull up a chair and enjoy a berry-filled pint with good company.",
+  },
+  {
     slug: "holiday-ale",
     name: "Holiday Ale",
     style: "Cranberry & Blood Orange Holiday Ale",
